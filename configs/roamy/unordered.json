@@ -1,0 +1,6 @@
+{
+  "extends": "default.json",
+  "chain_mode": "unordered_set",
+  "forbid_stage2_reuse": true,
+  "beam_width": 400
+}

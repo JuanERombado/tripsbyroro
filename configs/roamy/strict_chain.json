@@ -1,0 +1,9 @@
+{
+  "extends": "default.json",
+  "pair_policy": "pairs_as_score_bonus",
+  "geometry_mode": "hard_filter",
+  "chain_mode": "cycle",
+  "enforce_cycle_close": true,
+  "beam_width": 100,
+  "max_triplets_per_stage2": 100
+}

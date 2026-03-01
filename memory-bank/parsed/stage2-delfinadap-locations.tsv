@@ -1,0 +1,41 @@
+mode	destination	caption	decode_or_w3w	location_strong	status	solve_text
+car	BARODYNAMICS	“Join us at”	“Oil City”	CASPER, Wyoming	Probable	CASPER, Wyoming — “The Oil City.” Hint 11: take literally.
+car	EBULLIOSCOPE	“See lovely”	“City of 33 Churches”	ARZAMAS, Russia	Probable	ARZAMAS, Russia — image shows ~33 Orthodox churches.
+car	FURFURACEOUS	“Meet us at”	“Home of Peace”	MAIDUGURI, Nigeria	Unconfirmed	MAIDUGURI, Nigeria — Borno State’s official nickname, on every license plate. Dar es Salaam ruled out (Hint 11: “not its translation”).
+car	HAPAXANTHOUS	“You’ll like”	“City of Winds”	BAKU, Azerbaijan	Confirmed	BAKU, Azerbaijan — multiple solvers converged.
+car	HEKISTOTHERM	“Get down to”	“Capital of ___” + jets/plains	WINNIPEG, Canada	Probable	WINNIPEG, Canada — Capital of Manitoba, Winnipeg Jets. Alt: Fort Morgan, CO (“Capital of the Plains”).
+car	INCLINOMETER	“Come to”	“Diamond City of India”	SURAT, India	Confirmed	SURAT, India — processes 90% of world’s diamonds.
+car	MARIMBAPHONE	“Head off to”	“Queen City of the North”	MARQUETTE, MI	Probable	MARQUETTE, MI — official nickname.
+car	NEBULOPHOBIA	“Return to”	“Gateway to Death Valley”	BEATTY, Nevada	Confirmed	BEATTY, Nevada .
+car	OCHROLEUCOUS	“Drop in on”	“Pearl of the North” (Arabic)	MOSUL, Iraq	Confirmed	MOSUL, Iraq — only Arabic-speaking “Pearl of the North.”
+car	RECEPTACULAR	“Stay at”	“City of Roses” + “City of Ruins”	VISBY, Sweden	Confirmed	VISBY, Sweden — Gotland island.
+car	RISORGIMENTO	“Take in”	“City on Two Continents”	ISTANBUL, Turkey	Probable	ISTANBUL, Turkey .
+car	SALAMANDROID	“Stop off at”	“Lady of the Sea”	NANTUCKET, MA	Unconfirmed	NANTUCKET, MA — “The Little Grey Lady of the Sea.”
+car	SCAPULOMANCY	“Relax at”	“Island of ___” (partial)	POVEGLIA, Italy	Unconfirmed	POVEGLIA, Italy — “Island of Death.”
+car	THEANTHROPIC	“Encounter”	“Motherland of Cherry”	GIRESUN, Turkey	Probable	GIRESUN, Turkey — official city website: “Motherland of Cherry.” Ancient name Kerasus = root of “cherry.”
+car	ULTRAMONTANE	“Hop over to”	“Valley of the Rouge”	L’ASCENSION, Quebec	Unconfirmed	L’ASCENSION, Quebec — known as “La Vallée de la Rouge.” CanCon = Canadian Content.
+horse	ABERUNCATORS	“Vacation at”	reclined.smokes.mazelike	OKATO, New Zealand	Confirmed	OKATO, New Zealand
+horse	DEAMBULATORY	“Find us in”	headstart.anagram.griddled	NOVA RUSSAS, Brazil	Confirmed	NOVA RUSSAS, Brazil
+horse	FISSICOSTATE	“Have fun at”	towers.decoder.models	ČESKÉ BUDĚJOVICE, Czechia	Confirmed	ČESKÉ BUDĚJOVICE, Czechia
+horse	LACHRYMIFORM	“Now booking”	driven.hint.improving	CHRISTCHURCH, New Zealand	Confirmed	CHRISTCHURCH, New Zealand
+horse	LAEVODUCTION	“Ride out to”	dusts.enigma.desks	CASTELO BRANCO, Portugal	Confirmed	CASTELO BRANCO, Portugal
+horse	OLERICULTURE	NEW	calibrate.charted.nuzzle	SOKODE, Togo	Confirmed	SOKODE, Togo .
+horse	SCAFFMASTERS	NEW	quiz.delivers.equality	CURICÓ, Chile	Probable	CURICÓ, Chile .
+horse	UNDERBRIDGES	NEW	cryptically.packaging.bathrooms	MONKEY BAY, Malawi	Confirmed	MONKEY BAY, Malawi .
+horse	WINDCHEATERS	NEW	sticky.rejected.jigsaw	ANTALYA, Turkey	Probable	ANTALYA, Turkey .
+plane	ABOUTSLEDGES	“See you at”		AMBANJA, Madagascar	Confirmed	AMBANJA, Madagascar
+plane	ABSQUATULATE	“Such fun at”		SAINT-PIERRE, SPM	Confirmed	SAINT-PIERRE, SPM
+plane	ECTYPOGRAPHY	“Come visit”		KRASNODAR, Russia	Confirmed	KRASNODAR, Russia
+plane	ELEEMOSYNARY	“Chill at”		TUCUMÁN, Argentina	Confirmed	TUCUMÁN, Argentina
+plane	EPANASTROPHE	“Be well at”		DERBY, Western Australia	Confirmed	DERBY, Western Australia
+plane	EXSANGUINOUS	“You’ll love”		MANAUS, Brazil	Confirmed	MANAUS, Brazil
+plane	LAMPADEPHORE	“Go to”		PUNE, India	Confirmed	PUNE, India
+plane	LIGNIPERDOUS	“Now enjoy”		HASIK, Oman	Confirmed	HASIK, Oman
+plane	MACHAIRODONT	NEW		VELINGRAD, Bulgaria	Confirmed	VELINGRAD, Bulgaria .
+plane	NARRISCHKEIT	NEW		MARRAKESH, Morocco	Confirmed	MARRAKESH, Morocco — YSL Museum.
+plane	ODORIVECTORS	NEW		ORLANDO, Florida	Confirmed	ORLANDO, Florida — Airport entrance.
+plane	SAPONIFIABLE	NEW		CHARLOTTE, NC	Confirmed	CHARLOTTE, NC — NASCAR HoF.
+plane	SERPENTICIDE	NEW		EDMONTON, Canada	Confirmed	EDMONTON, Canada — Muttart Conservatory.
+plane	SNALLYGASTER	NEW		VLADIVOSTOK, Russia	Confirmed	VLADIVOSTOK, Russia — Golden Horn Bay.
+plane	TERAMORPHOUS	NEW		COCHABAMBA, Bolivia	Confirmed	COCHABAMBA, Bolivia — Christ of the Concord.
+plane	WINTERBOURNE	NEW		TACURONG, Philippines	Confirmed	TACURONG, Philippines — Talakudong Rotunda.

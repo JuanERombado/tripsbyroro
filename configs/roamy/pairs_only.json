@@ -1,0 +1,6 @@
+{
+  "extends": "default.json",
+  "pair_policy": "strict_pairs_only",
+  "geometry_mode": "ranked_with_soft_tolerance",
+  "beam_width": 100
+}

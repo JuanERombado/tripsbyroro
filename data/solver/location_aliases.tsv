@@ -1,0 +1,8 @@
+name_raw	name_norm	note
+L'ASCENSION	LASCENSION	Drop apostrophe for cache normalization
+NOVA RUSSAS	NOVARUSSAS	Collapse whitespace variant
+HEARD ISLAND	HEARDISLAND	Collapse whitespace variant
+ILE DE LA POSSESSION	ILEDELAPOSSESSION	Collapse whitespace variant
+TIERRA DEL FUEGO	TIERRADELFUEGO	Collapse whitespace variant
+CAIRNS, QUEENSLAND	CAIRNSQUEENSLAND	Collapse punctuation variant
+TOAD SUCK, AR	TOADSUCKAR	Collapse punctuation variant

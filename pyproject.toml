@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roamy-solver"
+version = "0.1.0"
+description = "Config-first hypothesis solver for the MrBeast Trips by Roamy frontier"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+packages = ["roamy_solver"]

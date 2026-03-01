@@ -1,0 +1,31 @@
+{
+  "node_universe": "stage1_delfinadap_51",
+  "pair_source": "stage1_answer_pairs",
+  "pair_policy": "prefer_pairs_but_allow_nonpair_fallback",
+  "geometry_mode": "ranked_with_soft_tolerance",
+  "tolerance_km": 5.0,
+  "max_triplets_per_stage2": 250,
+  "require_between": true,
+  "enforce_midpoint_bias": false,
+  "group_order": ["car", "horse", "plane"],
+  "chain_mode": "path",
+  "enforce_cycle_close": false,
+  "forbid_stage2_reuse": true,
+  "decode_modes": ["right", "left", "shared"],
+  "beam_width": 200,
+  "exact_search_threshold": 20000,
+  "top_k_results": 100,
+  "geometry_weights": {
+    "cross_track": 0.45,
+    "between": 0.25,
+    "endpoint_residual": 0.20,
+    "midpoint": 0.10,
+    "seed_bonus": 0.10
+  },
+  "score_weights": {
+    "geometry": 0.35,
+    "pair": 0.20,
+    "language": 0.35,
+    "constraints": 0.10
+  }
+}

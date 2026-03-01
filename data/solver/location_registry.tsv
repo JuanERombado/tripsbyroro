@@ -1,0 +1,122 @@
+name_norm	example_name	source_families	modes	lat	lon	cache_key	status
+ACCRA	ACCRA	stage1_delfinadap_51,stage1_pairs		5.55710960	-0.20123760	Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana	resolved
+ACCRAGHANA	Accra, Ghana	stage1_huntthebeast		5.55710960	-0.20123760	Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana	resolved
+ALGIERS	ALGIERS	stage1_delfinadap_51,stage1_pairs		36.77293330	3.05884450	Alger ⴷⵣⴰⵢⴻⵔ الجزائر, Daïra Sidi M'Hamed, Alger, 16007, Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر	resolved
+ALGIERSALGERIA	Algiers, Algeria	stage1_huntthebeast		36.77293330	3.05884450	Alger ⴷⵣⴰⵢⴻⵔ الجزائر, Daïra Sidi M'Hamed, Alger, 16007, Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر	resolved
+AMBANJAMADAGASCAR	AMBANJA, Madagascar	stage2_delfinadap_40	plane	-13.67581180	48.45277620	Ambanja, Diana, Province d'Antsiranana, Madagasikara / Madagascar	resolved
+ANKARA	ANKARA	stage1_delfinadap_51,stage1_pairs		39.92077590	32.85404970	Ankara, Çankaya, Ankara, İç Anadolu Bölgesi, 06420, Türkiye	resolved
+ANKARATURKEY	Ankara, Turkey	stage1_huntthebeast		39.92077590	32.85404970	Ankara, Çankaya, Ankara, İç Anadolu Bölgesi, 06420, Türkiye	resolved
+ANTALYATURKEY	ANTALYA, Turkey	stage2_delfinadap_40	horse	36.88657280	30.70302420	Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye	resolved
+ARLES	ARLES	stage1_delfinadap_51,stage1_pairs		43.67762230	4.63096530	Arles, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France métropolitaine, 13200, France	resolved
+ARLESFRANCE	Arles, France	stage1_huntthebeast		43.67762230	4.63096530	Arles, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France métropolitaine, 13200, France	resolved
+ARZAMASRUSSIA	ARZAMAS, Russia	stage2_delfinadap_40	car	55.38573560	43.81652280	Арзамас, городской округ Арзамас, Нижегородская область, Приволжский федеральный округ, Россия	resolved
+ASCENSIONISLAND	ASCENSION ISLAND	stage1_delfinadap_51,stage1_pairs		-7.94200000	-14.35789470	Ascension, Saint Helena, Ascension and Tristan da Cunha	resolved
+BABYLON	BABYLON?	stage1_delfinadap_51,stage1_pairs		32.53779180	44.42700290	مدينة بابل, طريق حلة - بغداد, الحلة, ناحية مرکز قضاء الحلة, قضاء الحلة, محافظة بابل, 51001, العراق	resolved
+BAKUAZERBAIJAN	BAKU, Azerbaijan	stage2_delfinadap_40	car	40.37558850	49.83280090	Bakı İnzibati Ərazisi, Azərbaycan	resolved
+BEATTYNEVADA	BEATTY, Nevada	stage2_delfinadap_40	car	36.94778200	-116.72015650	Beatty, Nye County, Nevada, 89003, United States	resolved
+BENINCITY	BENIN CITY?	stage1_delfinadap_51,stage1_pairs		6.33305860	5.62210580	Benin City, Oredo, Edo, 300241, Nigeria	resolved
+BUFFALO	BUFFALO	stage1_delfinadap_51,stage1_pairs		42.88641630	-78.87814930	Buffalo, Erie County, New York, United States	resolved
+BUFFALONEWYORK	Buffalo, New York	stage1_huntthebeast		42.88641630	-78.87814930	Buffalo, Erie County, New York, United States	resolved
+CAIRNSQUEENSLAND	CAIRNS, QUEENSLAND	stage1_delfinadap_51,stage1_pairs		-16.92066570	145.77218540	Cairns, Cairns Regional, Queensland, 4870, Australia	resolved
+CAIRNSQUEENSLANDAUSTRALIA	Cairns, Queensland, Australia	stage1_huntthebeast		-16.92066570	145.77218540	Cairns, Cairns Regional, Queensland, 4870, Australia	resolved
+CAIRO	CAIRO	stage1_delfinadap_51,stage1_pairs		30.04438790	31.23572570	القاهرة, مصر	resolved
+CAIROEGYPT	Cairo, Egypt	stage1_huntthebeast		30.04438790	31.23572570	القاهرة, مصر	resolved
+CASABLANCAMOROCCO	Casablanca, Morocco	stage1_huntthebeast					missing
+CASPERWYOMING	CASPER, Wyoming	stage2_delfinadap_40	car	42.85011910	-106.32513800	Casper, Natrona County, Wyoming, United States	resolved
+CASTELOBRANCOPORTUGAL	CASTELO BRANCO, Portugal	stage2_delfinadap_40	horse	39.97675830	-7.44605990	Castelo Branco, Portugal	resolved
+CEBUPHILIPPINES	Cebu, Philippines	stage1_huntthebeast					missing
+CESKEBUDEJOVICECZECHIA	ČESKÉ BUDĚJOVICE, Czechia	stage2_delfinadap_40	horse	48.97473570	14.47428500	České Budějovice, SO POÚ České Budějovice, SO ORP České Budějovice, okres České Budějovice, Jihočeský kraj, Jihozápad, Česko	resolved
+CHARLOTTENC	CHARLOTTE, NC	stage2_delfinadap_40	plane	35.22720860	-80.84308270	Charlotte, Mecklenburg County, North Carolina, United States	resolved
+CHRISTCHURCHNEWZEALAND	CHRISTCHURCH, New Zealand	stage2_delfinadap_40	horse	-43.53095500	172.63643430	Christchurch, Christchurch City, Canterbury, New Zealand / Aotearoa	resolved
+COCHABAMBABOLIVIA	COCHABAMBA, Bolivia	stage2_delfinadap_40	plane	-17.40124580	-66.16756810	Cochabamba, Villa Coronilla, Cochabamba, Cercado, Cochabamba, Bolivia	resolved
+COPENHAGEN	COPENHAGEN	stage1_delfinadap_51,stage1_pairs		55.68672430	12.57007240	København, Københavns Kommune, Region Hovedstaden, 1357, Danmark	resolved
+COPENHAGENDENMARK	Copenhagen, Denmark	stage1_huntthebeast		55.68672430	12.57007240	København, Københavns Kommune, Region Hovedstaden, 1357, Danmark	resolved
+CURICOCHILE	CURICÓ, Chile	stage2_delfinadap_40	horse	-34.98536800	-71.23937050	Curicó, Provincia de Curicó, Región del Maule, Chile	resolved
+DEKALB	DEKALB	stage1_delfinadap_51,stage1_pairs		41.89034470	-88.77139530	DeKalb County, Illinois, United States	resolved
+DEKALBILLINOIS	DeKalb, Illinois	stage1_huntthebeast		41.89034470	-88.77139530	DeKalb County, Illinois, United States	resolved
+DERBYWESTERNAUSTRALIA	DERBY, Western Australia	stage2_delfinadap_40	plane	-17.30319120	123.62872260	Derby, Shire Of Derby-West Kimberley, Western Australia, 6728, Australia	resolved
+DIMTU	DIMTU	stage1_delfinadap_51,stage1_pairs		6.93154780	38.12520510	Dimtu, Wolayita, ደቡብ ኢትዮጵያ ክልላዊ መንግስት South Ethiopia Regional State ولاية جنوب إثيوبيا الإقليمية, ኢትዮጵያ	resolved
+DIMTUETHIOPIA	Dimtu, Ethiopia	stage1_huntthebeast		6.93154780	38.12520510	Dimtu, Wolayita, ደቡብ ኢትዮጵያ ክልላዊ መንግስት South Ethiopia Regional State ولاية جنوب إثيوبيا الإقليمية, ኢትዮጵያ	resolved
+DIVO	DIVO	stage1_delfinadap_51,stage1_pairs		5.84053320	-5.35490490	Divo, Lôh-Djiboua, Gôh-Djiboua, Côte d’Ivoire	resolved
+DIVOIVORYCOAST	Divo, Ivory Coast	stage1_huntthebeast		5.84053320	-5.35490490	Divo, Lôh-Djiboua, Gôh-Djiboua, Côte d’Ivoire	resolved
+EDMONTONCANADA	EDMONTON, Canada	stage2_delfinadap_40	plane	53.54620550	-113.49124100	Edmonton, Alberta, Canada	resolved
+EYJAFJALLAJOKULL	EYJAFJALLAJOKULL	stage1_delfinadap_51,stage1_pairs		63.61979360	-19.61505030	Eyjafjallajökull, Rangárþing eystra, Suðurland, Ísland	resolved
+EYJAFJALLAJOKULLICELAND	Eyjafjallajökull, Iceland	stage1_huntthebeast		63.61979360	-19.61505030	Eyjafjallajökull, Rangárþing eystra, Suðurland, Ísland	resolved
+GEORGETOWNASCENSIONISLAND	Georgetown, Ascension Island	stage1_huntthebeast					missing
+GIRESUNTURKEY	GIRESUN, Turkey	stage2_delfinadap_40	car	40.65316170	38.51720320	Giresun, Karadeniz Bölgesi, Türkiye	resolved
+GRANADASPAIN	Granada, Spain	stage1_huntthebeast					missing
+HASIKOMAN	HASIK, Oman	stage2_delfinadap_40	plane	17.44142550	55.26739160	Hasik, حاسك, ولاية سدح, محافظة ظفار, عمان	resolved
+HEARDISLAND	HEARD ISLAND	stage1_delfinadap_51,stage1_huntthebeast,stage1_pairs		-53.08307060	73.53250350	Heard Island, Heard Island and McDonald Islands, Australia	resolved
+ILEDELAPOSSESSION	ILE DE LA POSSESSION	stage1_delfinadap_51,stage1_pairs		-46.41148540	51.66859410	Île de la Possession, Terres australes et antarctiques françaises, France	resolved
+ILEDELAPOSSESSIONCROZETISLANDS	Île de la Possession, Crozet Islands	stage1_huntthebeast		-46.41148540	51.66859410	Île de la Possession, Terres australes et antarctiques françaises, France	resolved
+ISTANBULTURKEY	ISTANBUL, Turkey	stage2_delfinadap_40	car	41.00638100	28.97587150	İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye	resolved
+ITURUP	ITURUP	stage1_delfinadap_51,stage1_pairs		44.99060850	147.83823210	Итуруп, Курильский муниципальный округ, Сахалинская область, Дальневосточный федеральный округ, Россия	resolved
+ITURUPRUSSIA	Iturup, Russia	stage1_huntthebeast		44.99060850	147.83823210	Итуруп, Курильский муниципальный округ, Сахалинская область, Дальневосточный федеральный округ, Россия	resolved
+KABUL	KABUL	stage1_delfinadap_51,stage1_pairs		34.52695030	69.18505840	کابل, کابل ښاروالۍ, ولایت كابل, 1001, افغانستان	resolved
+KABULAFGHANISTAN	Kabul, Afghanistan	stage1_huntthebeast		34.52695030	69.18505840	کابل, کابل ښاروالۍ, ولایت كابل, 1001, افغانستان	resolved
+KRASNODARRUSSIA	KRASNODAR, Russia	stage2_delfinadap_40	plane	45.03515320	38.97723960	Краснодар, городской округ Краснодар, Краснодарский край, Южный федеральный округ, 350000, Россия	resolved
+KUPANG	KUPANG	stage1_delfinadap_51,stage1_pairs		-10.16322090	123.60177550	Kupang, Nusa Tenggara Timur, Nusa Tenggara, Indonesia	resolved
+KUPANGINDONESIA	Kupang, Indonesia	stage1_huntthebeast		-10.16322090	123.60177550	Kupang, Nusa Tenggara Timur, Nusa Tenggara, Indonesia	resolved
+LAHORE	LAHORE	stage1_delfinadap_51,stage1_pairs		31.56568220	74.31418290	لاہور, تحصیل لاہور شہر, ضلع لاہور, لاہور ڈویژن, پنجاب, 54500, پاکستان	resolved
+LAHOREPAKISTAN	Lahore, Pakistan	stage1_huntthebeast		31.56568220	74.31418290	لاہور, تحصیل لاہور شہر, ضلع لاہور, لاہور ڈویژن, پنجاب, 54500, پاکستان	resolved
+LASCENSIONQUEBEC	L’ASCENSION, Quebec	stage2_delfinadap_40	car	46.55030770	-74.82993930	L'Ascension, Antoine-Labelle, Laurentides, Québec, J0T 1W0, Canada	resolved
+LIMA	LIMA	stage1_delfinadap_51,stage1_pairs		-12.04598080	-77.03059120	Lima, Lima Metropolitana, Lima, 15001, Perú	resolved
+LIMAPERU	Lima, Peru	stage1_huntthebeast		-12.04598080	-77.03059120	Lima, Lima Metropolitana, Lima, 15001, Perú	resolved
+LINCOLNNEBRASKA	Lincoln, Nebraska	stage1_huntthebeast					missing
+LOWERHUTTNEWZEALAND	Lower Hutt, New Zealand	stage1_huntthebeast					missing
+MAIDUGURINIGERIA	MAIDUGURI, Nigeria	stage2_delfinadap_40	car	11.83953750	13.15362140	Maiduguri, Borno, 600233, Nigeria	resolved
+MALEMALDIVES	MALÉ, Maldives?	stage1_delfinadap_51,stage1_pairs		4.17798790	73.51073870	މާލެ, ދިވެހިރާއްޖެ	resolved
+MANAUSBRAZIL	MANAUS, Brazil	stage2_delfinadap_40	plane	-3.13163330	-59.98250410	Manaus, Região Geográfica Imediata de Manaus, Região Geográfica Intermediária de Manaus, Amazonas, Região Norte, 69000-000, Brasil	resolved
+MAPUTO	MAPUTO	stage1_delfinadap_51,stage1_pairs		-25.96621300	32.56745000	Cidade de Maputo, Zona Sul, Moçambique	resolved
+MAPUTOMOZAMBIQUE	Maputo, Mozambique	stage1_huntthebeast		-25.96621300	32.56745000	Cidade de Maputo, Zona Sul, Moçambique	resolved
+MARQUETTEMI	MARQUETTE, MI	stage2_delfinadap_40	car	46.44815210	-87.63058990	Marquette County, Michigan, United States	resolved
+MARRAKESHMOROCCO	MARRAKESH, Morocco	stage2_delfinadap_40	plane	31.62582570	-7.98916080	Marrakech ⵎⵕⵕⴰⴽⵯⵛ مراكش, Pachalik de Marrakech, Préfecture de Marrakech عمالة مراكش, Marrakech-Safi ⵎⵕⵕⴰⴽⵛ-ⴰⵙⴼⵉ مراكش-أسفي, Maroc ⵍⵎⵖⵔⵉⴱ المغرب	resolved
+MONKEYBAYMALAWI	MONKEY BAY, Malawi	stage2_delfinadap_40	horse	-14.08292080	34.91949370	Monkey Bay, S128, Monkey Bay, Nankumba, Mangochi, Southern Region, Malawi	resolved
+MONTREAL	MONTREAL	stage1_delfinadap_51,stage1_pairs		45.50318240	-73.56980650	Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada	resolved
+MONTREALCANADA	Montreal, Canada	stage1_huntthebeast		45.50318240	-73.56980650	Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada	resolved
+MOSCOW	MOSCOW	stage1_delfinadap_51,stage1_pairs		55.62557800	37.60639160	Москва, Центральный федеральный округ, Россия	resolved
+MOSCOWRUSSIA	Moscow, Russia	stage1_huntthebeast		55.62557800	37.60639160	Москва, Центральный федеральный округ, Россия	resolved
+MOSULIRAQ	MOSUL, Iraq	stage2_delfinadap_40	car	36.34369410	43.09971560	الموصل, محلة 415, حي السكك, الموصل, ناحية مرکز قضاء الموصل, قضاء الموصل, محافظة نینوى, العراق	resolved
+NANTUCKETMA	NANTUCKET, MA	stage2_delfinadap_40	car	41.28444080	-70.09842000	Nantucket, Massachusetts, United States	resolved
+NAZARE	NAZARÉ	stage1_delfinadap_51,stage1_pairs		-13.03455860	-39.00625150	Nazaré, Região Geográfica Imediata de Nazaré – Maragogipe, Região Geográfica Intermediária de Santo Antônio de Jesus, Bahia, 44400-000, Brasil	resolved
+NAZAREPORTUGAL	Nazaré, Portugal	stage1_huntthebeast		-13.03455860	-39.00625150	Nazaré, Região Geográfica Imediata de Nazaré – Maragogipe, Região Geográfica Intermediária de Santo Antônio de Jesus, Bahia, 44400-000, Brasil	resolved
+NEWORLEANS	NEW ORLEANS?	stage1_delfinadap_51,stage1_pairs		29.95614220	-90.07339340	New Orleans, Orleans Parish, Louisiana, United States	resolved
+NEWORLEANSLOUISIANA	New Orleans, Louisiana	stage1_huntthebeast		29.95614220	-90.07339340	New Orleans, Orleans Parish, Louisiana, United States	resolved
+NOME	NOME	stage1_delfinadap_51,stage1_pairs		64.49899220	-165.39879940	Nome, Unorganized Borough, Alaska, United States	resolved
+NOMEALASKA	Nome, Alaska	stage1_huntthebeast		64.49899220	-165.39879940	Nome, Unorganized Borough, Alaska, United States	resolved
+NOVARUSSASBRAZIL	NOVA RUSSAS, Brazil	stage2_delfinadap_40	horse	-4.70516810	-40.56551900	Nova Russas, Região Geográfica Imediata de Crateús, Região Geográfica Intermediária de Crateús, Ceará, Região Nordeste, 62200-000, Brasil	resolved
+OKATONEWZEALAND	OKATO, New Zealand	stage2_delfinadap_40	horse	-39.19100690	173.87998220	Ōkato, New Plymouth District, Taranaki, 4335, New Zealand / Aotearoa	resolved
+ORLANDOFLORIDA	ORLANDO, Florida	stage2_delfinadap_40	plane	28.54212180	-81.37904500	Orlando, Orange County, Florida, United States	resolved
+POVEGLIAITALY	POVEGLIA, Italy	stage2_delfinadap_40	car	45.38270220	12.33093500	Poveglia, Lido-Pellestrina, Malamocco, Venezia, Veneto, Italia	resolved
+PUNEINDIA	PUNE, India	stage2_delfinadap_40	plane	18.52137380	73.85450710	Pune, Pune City, Pune, Maharashtra, 411001, India	resolved
+QUITOECUADOR	QUITO, Ecuador	stage1_delfinadap_51,stage1_huntthebeast,stage1_pairs		-0.22016410	-78.51232740	Quito, Pichincha, 170130, Ecuador	resolved
+SAINTPIERRESPM	SAINT-PIERRE, SPM	stage2_delfinadap_40	plane	46.78131960	-56.18063110	SPM Télécom, Saint-Pierre, Saint-Pierre-et-Miquelon, 97500, France	resolved
+SEOUL	SEOUL	stage1_delfinadap_51,stage1_pairs		37.56667910	126.97829140	서울특별시, 대한민국	resolved
+SOKODETOGO	SOKODE, Togo	stage2_delfinadap_40	horse	8.98741750	1.13578520	Sokodé, Tchaoudjo, Région Centrale, Togo	resolved
+SURATINDIA	SURAT, India	stage2_delfinadap_40	car	21.20948920	72.83170580	Surat, Katargam Taluka, Surat, Gujarat, 395008, India	resolved
+TACURONGPHILIPPINES	TACURONG, Philippines	stage2_delfinadap_40	plane	6.68843680	124.67865760	Tacurong, Sultan Kudarat, Soccsksargen, 9800, Philippines	resolved
+TALLINN	TALLINN	stage1_delfinadap_51,stage1_pairs		59.43724200	24.75726930	Tallinn, Harju maakond, Eesti	resolved
+TALLINNESTONIA	Tallinn, Estonia	stage1_huntthebeast		59.43724200	24.75726930	Tallinn, Harju maakond, Eesti	resolved
+TAMPA	TAMPA	stage1_delfinadap_51,stage1_pairs		27.94498540	-82.45831070	Tampa, Hillsborough County, Florida, United States	resolved
+TAMPAFLORIDA	Tampa, Florida	stage1_huntthebeast		27.94498540	-82.45831070	Tampa, Hillsborough County, Florida, United States	resolved
+TASHKENT	TASHKENT	stage1_delfinadap_51,stage1_pairs		41.31233630	69.27870790	Toshkent shahri, 100000, Oʻzbekiston	resolved
+TASHKENTUZBEKISTAN	Tashkent, Uzbekistan	stage1_huntthebeast		41.31233630	69.27870790	Toshkent shahri, 100000, Oʻzbekiston	resolved
+TBILISI	TBILISI?	stage1_delfinadap_51,stage1_pairs		41.69345910	44.80144950	თბილისი, საქართველო	resolved
+TBILISIGEORGIA	Tbilisi, Georgia	stage1_huntthebeast		41.69345910	44.80144950	თბილისი, საქართველო	resolved
+THANEINDIA	THANE, India?	stage1_delfinadap_51,stage1_huntthebeast,stage1_pairs		19.36535980	73.36854370	Thane, Maharashtra, India	resolved
+TIERRADELFUEGO	TIERRA DEL FUEGO	stage1_delfinadap_51,stage1_pairs		-54.38152130	-67.56789970	Tierra del Fuego, Argentina	resolved
+TIERRADELFUEGOARGENTINA	Tierra del Fuego, Argentina	stage1_huntthebeast		-54.38152130	-67.56789970	Tierra del Fuego, Argentina	resolved
+TIJUANA	TIJUANA	stage1_delfinadap_51,stage1_pairs		32.53173970	-117.01952900	Tijuana, Municipio de Tijuana, Baja California, 22320, México	resolved
+TIJUANAMEXICO	Tijuana, Mexico	stage1_huntthebeast		32.53173970	-117.01952900	Tijuana, Municipio de Tijuana, Baja California, 22320, México	resolved
+TOADSUCKAR	TOAD SUCK, AR	stage1_delfinadap_51,stage1_pairs		35.07564110	-92.55988240	Toad Suck, Perry County, Arkansas, United States	resolved
+TUCUMANARGENTINA	TUCUMÁN, Argentina	stage2_delfinadap_40	plane	-27.04484240	-65.36579540	Tucumán, Argentina	resolved
+UPPERHUTT	UPPER HUTT	stage1_delfinadap_51,stage1_pairs		-41.12406740	175.06995890	Upper Hutt, Upper Hutt City, Wellington, 5218, New Zealand / Aotearoa	resolved
+VELINGRADBULGARIA	VELINGRAD, Bulgaria	stage2_delfinadap_40	plane	42.02835890	23.99444080	Велинград, Пазарджик, 4600, България	resolved
+VISBYSWEDEN	VISBY, Sweden	stage2_delfinadap_40	car	57.63793610	18.29798200	Visby, Gotlands kommun, Gotlands län, 621 45, Sverige	resolved
+VLADIVOSTOKRUSSIA	VLADIVOSTOK, Russia	stage2_delfinadap_40	plane	43.11506780	131.88557680	Владивосток, Владивостокский городской округ, Приморский край, Дальневосточный федеральный округ, 690000, Россия	resolved
+WICHITA	WICHITA	stage1_delfinadap_51,stage1_pairs		37.69223610	-97.33754480	Wichita, Sedgwick County, Kansas, United States	resolved
+WICHITAKANSAS	Wichita, Kansas	stage1_huntthebeast		37.69223610	-97.33754480	Wichita, Sedgwick County, Kansas, United States	resolved
+WINNIPEGCANADA	WINNIPEG, Canada	stage2_delfinadap_40	car	49.89553670	-97.13845840	Winnipeg, Manitoba, Canada	resolved
+YELLOWKNIFE	YELLOWKNIFE	stage1_delfinadap_51,stage1_pairs		62.45408070	-114.37738500	Yellowknife, North Slave Region, Northwest Territories, Canada	resolved
+YELLOWKNIFECANADA	Yellowknife, Canada	stage1_huntthebeast		62.45408070	-114.37738500	Yellowknife, North Slave Region, Northwest Territories, Canada	resolved
+YELLOWSTONE	YELLOWSTONE?	stage1_delfinadap_51,stage1_pairs					missing

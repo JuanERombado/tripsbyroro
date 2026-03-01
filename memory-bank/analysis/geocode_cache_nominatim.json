@@ -1,0 +1,462 @@
+{
+  "ACCRA": {
+    "lat": 5.5571096,
+    "lon": -0.2012376,
+    "display_name": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana"
+  },
+  "ALGIERS": {
+    "lat": 36.7729333,
+    "lon": 3.0588445,
+    "display_name": "Alger ⴷⵣⴰⵢⴻⵔ الجزائر, Daïra Sidi M'Hamed, Alger, 16007, Algérie ⵍⵣⵣⴰⵢⴻⵔ الجزائر"
+  },
+  "AMBANJA, Madagascar": {
+    "lat": -13.6758118,
+    "lon": 48.4527762,
+    "display_name": "Ambanja, Diana, Province d'Antsiranana, Madagasikara / Madagascar"
+  },
+  "ANKARA": {
+    "lat": 39.9207759,
+    "lon": 32.8540497,
+    "display_name": "Ankara, Çankaya, Ankara, İç Anadolu Bölgesi, 06420, Türkiye"
+  },
+  "ANTALYA, Turkey": {
+    "lat": 36.8865728,
+    "lon": 30.7030242,
+    "display_name": "Antalya, Muratpaşa, Antalya, Akdeniz Bölgesi, 07050, Türkiye"
+  },
+  "ARLES": {
+    "lat": 43.6776223,
+    "lon": 4.6309653,
+    "display_name": "Arles, Bouches-du-Rhône, Provence-Alpes-Côte d'Azur, France métropolitaine, 13200, France"
+  },
+  "ARZAMAS, Russia": {
+    "lat": 55.3857356,
+    "lon": 43.8165228,
+    "display_name": "Арзамас, городской округ Арзамас, Нижегородская область, Приволжский федеральный округ, Россия"
+  },
+  "ASCENSION ISLAND": {
+    "lat": -7.942,
+    "lon": -14.3578947,
+    "display_name": "Ascension, Saint Helena, Ascension and Tristan da Cunha"
+  },
+  "Accra": {
+    "lat": 5.5571096,
+    "lon": -0.2012376,
+    "display_name": "Accra, Korle-Klottey Municipal District, Greater Accra Region, Ghana"
+  },
+  "Ambanja, Madagascar": {
+    "lat": -13.6758118,
+    "lon": 48.4527762,
+    "display_name": "Ambanja, Diana, Province d'Antsiranana, Madagasikara / Madagascar"
+  },
+  "BABYLON": {
+    "lat": 32.5377918,
+    "lon": 44.4270029,
+    "display_name": "مدينة بابل, طريق حلة - بغداد, الحلة, ناحية مرکز قضاء الحلة, قضاء الحلة, محافظة بابل, 51001, العراق"
+  },
+  "BAKU, Azerbaijan": {
+    "lat": 40.3755885,
+    "lon": 49.8328009,
+    "display_name": "Bakı İnzibati Ərazisi, Azərbaycan"
+  },
+  "BEATTY, Nevada": {
+    "lat": 36.947782,
+    "lon": -116.7201565,
+    "display_name": "Beatty, Nye County, Nevada, 89003, United States"
+  },
+  "BENIN CITY": {
+    "lat": 6.3330586,
+    "lon": 5.6221058,
+    "display_name": "Benin City, Oredo, Edo, 300241, Nigeria"
+  },
+  "BUFFALO": {
+    "lat": 42.8864163,
+    "lon": -78.8781493,
+    "display_name": "Buffalo, Erie County, New York, United States"
+  },
+  "Cairns, Queensland, Australia": {
+    "lat": -16.9206657,
+    "lon": 145.7721854,
+    "display_name": "Cairns, Cairns Regional, Queensland, 4870, Australia"
+  },
+  "CAIRO": {
+    "lat": 30.0443879,
+    "lon": 31.2357257,
+    "display_name": "القاهرة, مصر"
+  },
+  "CASPER, Wyoming": {
+    "lat": 42.8501191,
+    "lon": -106.325138,
+    "display_name": "Casper, Natrona County, Wyoming, United States"
+  },
+  "CASTELO BRANCO, Portugal": {
+    "lat": 39.9767583,
+    "lon": -7.4460599,
+    "display_name": "Castelo Branco, Portugal"
+  },
+  "CHARLOTTE, NC": {
+    "lat": 35.2272086,
+    "lon": -80.8430827,
+    "display_name": "Charlotte, Mecklenburg County, North Carolina, United States"
+  },
+  "CHRISTCHURCH, New Zealand": {
+    "lat": -43.530955,
+    "lon": 172.6364343,
+    "display_name": "Christchurch, Christchurch City, Canterbury, New Zealand / Aotearoa"
+  },
+  "COCHABAMBA, Bolivia": {
+    "lat": -17.4012458,
+    "lon": -66.1675681,
+    "display_name": "Cochabamba, Villa Coronilla, Cochabamba, Cercado, Cochabamba, Bolivia"
+  },
+  "COPENHAGEN": {
+    "lat": 55.6867243,
+    "lon": 12.5700724,
+    "display_name": "København, Københavns Kommune, Region Hovedstaden, 1357, Danmark"
+  },
+  "CURICÓ, Chile": {
+    "lat": -34.985368,
+    "lon": -71.2393705,
+    "display_name": "Curicó, Provincia de Curicó, Región del Maule, Chile"
+  },
+  "Cairo": {
+    "lat": 30.0443879,
+    "lon": 31.2357257,
+    "display_name": "القاهرة, مصر"
+  },
+  "DEKALB": {
+    "lat": 41.8903447,
+    "lon": -88.7713953,
+    "display_name": "DeKalb County, Illinois, United States"
+  },
+  "DERBY, Western Australia": {
+    "lat": -17.3031912,
+    "lon": 123.6287226,
+    "display_name": "Derby, Shire Of Derby-West Kimberley, Western Australia, 6728, Australia"
+  },
+  "DIMTU": {
+    "lat": 6.9315478,
+    "lon": 38.1252051,
+    "display_name": "Dimtu, Wolayita, ደቡብ ኢትዮጵያ ክልላዊ መንግስት South Ethiopia Regional State ولاية جنوب إثيوبيا الإقليمية, ኢትዮጵያ"
+  },
+  "DIVO": {
+    "lat": 5.8405332,
+    "lon": -5.3549049,
+    "display_name": "Divo, Lôh-Djiboua, Gôh-Djiboua, Côte d’Ivoire"
+  },
+  "EDMONTON, Canada": {
+    "lat": 53.5462055,
+    "lon": -113.491241,
+    "display_name": "Edmonton, Alberta, Canada"
+  },
+  "EYJAFJALLAJOKULL": {
+    "lat": 63.6197936,
+    "lon": -19.6150503,
+    "display_name": "Eyjafjallajökull, Rangárþing eystra, Suðurland, Ísland"
+  },
+  "GIRESUN, Turkey": {
+    "lat": 40.6531617,
+    "lon": 38.5172032,
+    "display_name": "Giresun, Karadeniz Bölgesi, Türkiye"
+  },
+  "HASIK, Oman": {
+    "lat": 17.4414255,
+    "lon": 55.2673916,
+    "display_name": "Hasik, حاسك, ولاية سدح, محافظة ظفار, عمان"
+  },
+  "HEARD ISLAND": {
+    "lat": -53.0830706,
+    "lon": 73.5325035,
+    "display_name": "Heard Island, Heard Island and McDonald Islands, Australia"
+  },
+  "Heard Island": {
+    "lat": -53.0830706,
+    "lon": 73.5325035,
+    "display_name": "Heard Island, Heard Island and McDonald Islands, Australia"
+  },
+  "Ile de la Possession, French Southern Territories": {
+    "lat": -46.4114854,
+    "lon": 51.6685941,
+    "display_name": "Île de la Possession, Terres australes et antarctiques françaises, France"
+  },
+  "ISTANBUL, Turkey": {
+    "lat": 41.006381,
+    "lon": 28.9758715,
+    "display_name": "İstanbul, Fatih, İstanbul, Marmara Bölgesi, 34122, Türkiye"
+  },
+  "ITURUP": {
+    "lat": 44.9906085,
+    "lon": 147.8382321,
+    "display_name": "Итуруп, Курильский муниципальный округ, Сахалинская область, Дальневосточный федеральный округ, Россия"
+  },
+  "KABUL": {
+    "lat": 34.5269503,
+    "lon": 69.1850584,
+    "display_name": "کابل, کابل ښاروالۍ, ولایت كابل, 1001, افغانستان"
+  },
+  "KRASNODAR, Russia": {
+    "lat": 45.0351532,
+    "lon": 38.9772396,
+    "display_name": "Краснодар, городской округ Краснодар, Краснодарский край, Южный федеральный округ, 350000, Россия"
+  },
+  "KUPANG": {
+    "lat": -10.1632209,
+    "lon": 123.6017755,
+    "display_name": "Kupang, Nusa Tenggara Timur, Nusa Tenggara, Indonesia"
+  },
+  "L'Ascension, Quebec": {
+    "lat": 46.5503077,
+    "lon": -74.8299393,
+    "display_name": "L'Ascension, Antoine-Labelle, Laurentides, Québec, J0T 1W0, Canada"
+  },
+  "LAHORE": {
+    "lat": 31.5656822,
+    "lon": 74.3141829,
+    "display_name": "لاہور, تحصیل لاہور شہر, ضلع لاہور, لاہور ڈویژن, پنجاب, 54500, پاکستان"
+  },
+  "LIMA": {
+    "lat": -12.0459808,
+    "lon": -77.0305912,
+    "display_name": "Lima, Lima Metropolitana, Lima, 15001, Perú"
+  },
+  "Lima": {
+    "lat": -12.0459808,
+    "lon": -77.0305912,
+    "display_name": "Lima, Lima Metropolitana, Lima, 15001, Perú"
+  },
+  "L’ASCENSION, Quebec": {
+    "lat": 46.5503077,
+    "lon": -74.8299393,
+    "display_name": "L'Ascension, Antoine-Labelle, Laurentides, Québec, J0T 1W0, Canada"
+  },
+  "MAIDUGURI, Nigeria": {
+    "lat": 11.8395375,
+    "lon": 13.1536214,
+    "display_name": "Maiduguri, Borno, 600233, Nigeria"
+  },
+  "MALÉ, Maldives": {
+    "lat": 4.1779879,
+    "lon": 73.5107387,
+    "display_name": "މާލެ, ދިވެހިރާއްޖެ"
+  },
+  "MANAUS, Brazil": {
+    "lat": -3.1316333,
+    "lon": -59.9825041,
+    "display_name": "Manaus, Região Geográfica Imediata de Manaus, Região Geográfica Intermediária de Manaus, Amazonas, Região Norte, 69000-000, Brasil"
+  },
+  "MAPUTO": {
+    "lat": -25.966213,
+    "lon": 32.56745,
+    "display_name": "Cidade de Maputo, Zona Sul, Moçambique"
+  },
+  "MARQUETTE, MI": {
+    "lat": 46.4481521,
+    "lon": -87.6305899,
+    "display_name": "Marquette County, Michigan, United States"
+  },
+  "MARRAKESH, Morocco": {
+    "lat": 31.6258257,
+    "lon": -7.9891608,
+    "display_name": "Marrakech ⵎⵕⵕⴰⴽⵯⵛ مراكش, Pachalik de Marrakech, Préfecture de Marrakech عمالة مراكش, Marrakech-Safi ⵎⵕⵕⴰⴽⵛ-ⴰⵙⴼⵉ مراكش-أسفي, Maroc ⵍⵎⵖⵔⵉⴱ المغرب"
+  },
+  "MONKEY BAY, Malawi": {
+    "lat": -14.0829208,
+    "lon": 34.9194937,
+    "display_name": "Monkey Bay, S128, Monkey Bay, Nankumba, Mangochi, Southern Region, Malawi"
+  },
+  "MONTREAL": {
+    "lat": 45.5031824,
+    "lon": -73.5698065,
+    "display_name": "Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada"
+  },
+  "MOSCOW": {
+    "lat": 55.625578,
+    "lon": 37.6063916,
+    "display_name": "Москва, Центральный федеральный округ, Россия"
+  },
+  "MOSUL, Iraq": {
+    "lat": 36.3436941,
+    "lon": 43.0997156,
+    "display_name": "الموصل, محلة 415, حي السكك, الموصل, ناحية مرکز قضاء الموصل, قضاء الموصل, محافظة نینوى, العراق"
+  },
+  "Montreal": {
+    "lat": 45.5031824,
+    "lon": -73.5698065,
+    "display_name": "Montréal, Agglomération de Montréal, Montréal (région administrative), Québec, Canada"
+  },
+  "NANTUCKET, MA": {
+    "lat": 41.2844408,
+    "lon": -70.09842,
+    "display_name": "Nantucket, Massachusetts, United States"
+  },
+  "NAZARÉ": {
+    "lat": -13.0345586,
+    "lon": -39.0062515,
+    "display_name": "Nazaré, Região Geográfica Imediata de Nazaré – Maragogipe, Região Geográfica Intermediária de Santo Antônio de Jesus, Bahia, 44400-000, Brasil"
+  },
+  "NEW ORLEANS": {
+    "lat": 29.9561422,
+    "lon": -90.0733934,
+    "display_name": "New Orleans, Orleans Parish, Louisiana, United States"
+  },
+  "NOME": {
+    "lat": 64.4989922,
+    "lon": -165.3987994,
+    "display_name": "Nome, Unorganized Borough, Alaska, United States"
+  },
+  "NOVA RUSSAS, Brazil": {
+    "lat": -4.7051681,
+    "lon": -40.565519,
+    "display_name": "Nova Russas, Região Geográfica Imediata de Crateús, Região Geográfica Intermediária de Crateús, Ceará, Região Nordeste, 62200-000, Brasil"
+  },
+  "Nova Russas, Brazil": {
+    "lat": -4.7051681,
+    "lon": -40.565519,
+    "display_name": "Nova Russas, Região Geográfica Imediata de Crateús, Região Geográfica Intermediária de Crateús, Ceará, Região Nordeste, 62200-000, Brasil"
+  },
+  "OKATO, New Zealand": {
+    "lat": -39.1910069,
+    "lon": 173.8799822,
+    "display_name": "Ōkato, New Plymouth District, Taranaki, 4335, New Zealand / Aotearoa"
+  },
+  "ORLANDO, Florida": {
+    "lat": 28.5421218,
+    "lon": -81.379045,
+    "display_name": "Orlando, Orange County, Florida, United States"
+  },
+  "POVEGLIA, Italy": {
+    "lat": 45.3827022,
+    "lon": 12.330935,
+    "display_name": "Poveglia, Lido-Pellestrina, Malamocco, Venezia, Veneto, Italia"
+  },
+  "PUNE, India": {
+    "lat": 18.5213738,
+    "lon": 73.8545071,
+    "display_name": "Pune, Pune City, Pune, Maharashtra, 411001, India"
+  },
+  "Quito, Ecuador": {
+    "lat": -0.2201641,
+    "lon": -78.5123274,
+    "display_name": "Quito, Pichincha, 170130, Ecuador"
+  },
+  "SAINT-PIERRE, SPM": {
+    "lat": 46.7813196,
+    "lon": -56.1806311,
+    "display_name": "SPM Télécom, Saint-Pierre, Saint-Pierre-et-Miquelon, 97500, France"
+  },
+  "SEOUL": {
+    "lat": 37.5666791,
+    "lon": 126.9782914,
+    "display_name": "서울특별시, 대한민국"
+  },
+  "SOKODE, Togo": {
+    "lat": 8.9874175,
+    "lon": 1.1357852,
+    "display_name": "Sokodé, Tchaoudjo, Région Centrale, Togo"
+  },
+  "SURAT, India": {
+    "lat": 21.2094892,
+    "lon": 72.8317058,
+    "display_name": "Surat, Katargam Taluka, Surat, Gujarat, 395008, India"
+  },
+  "TACURONG, Philippines": {
+    "lat": 6.6884368,
+    "lon": 124.6786576,
+    "display_name": "Tacurong, Sultan Kudarat, Soccsksargen, 9800, Philippines"
+  },
+  "TALLINN": {
+    "lat": 59.437242,
+    "lon": 24.7572693,
+    "display_name": "Tallinn, Harju maakond, Eesti"
+  },
+  "TAMPA": {
+    "lat": 27.9449854,
+    "lon": -82.4583107,
+    "display_name": "Tampa, Hillsborough County, Florida, United States"
+  },
+  "TASHKENT": {
+    "lat": 41.3123363,
+    "lon": 69.2787079,
+    "display_name": "Toshkent shahri, 100000, Oʻzbekiston"
+  },
+  "TBILISI": {
+    "lat": 41.6934591,
+    "lon": 44.8014495,
+    "display_name": "თბილისი, საქართველო"
+  },
+  "THANE, India": {
+    "lat": 19.3653598,
+    "lon": 73.3685437,
+    "display_name": "Thane, Maharashtra, India"
+  },
+  "Tierra del Fuego, Argentina": {
+    "lat": -54.3815213,
+    "lon": -67.5678997,
+    "display_name": "Tierra del Fuego, Argentina"
+  },
+  "TIJUANA": {
+    "lat": 32.5317397,
+    "lon": -117.019529,
+    "display_name": "Tijuana, Municipio de Tijuana, Baja California, 22320, México"
+  },
+  "Toad Suck, Arkansas, USA": {
+    "lat": 35.0756411,
+    "lon": -92.5598824,
+    "display_name": "Toad Suck, Perry County, Arkansas, United States"
+  },
+  "TUCUMÁN, Argentina": {
+    "lat": -27.0448424,
+    "lon": -65.3657954,
+    "display_name": "Tucumán, Argentina"
+  },
+  "UPPER HUTT": {
+    "lat": -41.1240674,
+    "lon": 175.0699589,
+    "display_name": "Upper Hutt, Upper Hutt City, Wellington, 5218, New Zealand / Aotearoa"
+  },
+  "VELINGRAD, Bulgaria": {
+    "lat": 42.0283589,
+    "lon": 23.9944408,
+    "display_name": "Велинград, Пазарджик, 4600, България"
+  },
+  "VISBY, Sweden": {
+    "lat": 57.6379361,
+    "lon": 18.297982,
+    "display_name": "Visby, Gotlands kommun, Gotlands län, 621 45, Sverige"
+  },
+  "VLADIVOSTOK, Russia": {
+    "lat": 43.1150678,
+    "lon": 131.8855768,
+    "display_name": "Владивосток, Владивостокский городской округ, Приморский край, Дальневосточный федеральный округ, 690000, Россия"
+  },
+  "WICHITA": {
+    "lat": 37.6922361,
+    "lon": -97.3375448,
+    "display_name": "Wichita, Sedgwick County, Kansas, United States"
+  },
+  "WINNIPEG, Canada": {
+    "lat": 49.8955367,
+    "lon": -97.1384584,
+    "display_name": "Winnipeg, Manitoba, Canada"
+  },
+  "YELLOWKNIFE": {
+    "lat": 62.4540807,
+    "lon": -114.377385,
+    "display_name": "Yellowknife, North Slave Region, Northwest Territories, Canada"
+  },
+  "Yellowstone National Park, USA": {
+    "lat": 44.6200885,
+    "lon": -110.5606893,
+    "display_name": "Yellowstone National Park, Wyoming, United States"
+  },
+  "Yellowknife": {
+    "lat": 62.4540807,
+    "lon": -114.377385,
+    "display_name": "Yellowknife, North Slave Region, Northwest Territories, Canada"
+  },
+  "ČESKÉ BUDĚJOVICE, Czechia": {
+    "lat": 48.9747357,
+    "lon": 14.474285,
+    "display_name": "České Budějovice, SO POÚ České Budějovice, SO ORP České Budějovice, okres České Budějovice, Jihočeský kraj, Jihozápad, Česko"
+  }
+}
